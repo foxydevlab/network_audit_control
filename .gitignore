@@ -1,0 +1,12 @@
+# Runtime backups, snapshots & local target lists
+backups/
+snapshots/
+logs/
+*.bak
+*.tmp
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+*~
+*.swp
