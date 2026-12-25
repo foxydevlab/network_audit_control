@@ -3,6 +3,7 @@
 **Interactive process network auditing, traffic control, and domain sinkhole suite for Linux (`netguard.sh`) with a portable Windows 11 port (`NetGuard.bat`).**
 
 ---
+<img width="1129" height="547" alt="network_audit_control_20261225_232611" src="https://github.com/user-attachments/assets/3f4808ce-e371-496b-bd37-94252b2c15e0" />
 
 ## Overview
 
